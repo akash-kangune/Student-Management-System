@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Database files
+*.db
+
+# Package files
+*.jar
+
+# IDE files
+*.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+bin/
+build/
+out/
